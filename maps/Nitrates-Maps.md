@@ -6,8 +6,7 @@ The following page gives access to the online maps available relating to the Gro
 
  [[ figure3.png | width=400]] |
  --- |
- Figure 3. Overview of cropland input and output (Gg N/yr) in the study area (Tulare Lake Basin and
-Salinas Valley) in 2005. |
+ Figure 3. Overview of cropland input and output (Gg N/yr) in the study area (Tulare Lake Basin and Salinas Valley) in 2005. |
 
  [ [[figure4.png | width=400]] ](http://cstars.github.io/ceres-maps/examples/nitrates/fertilizer.html) |
  --- |
@@ -19,9 +18,7 @@ Salinas Valley) in 2005. |
 
  [[ figure6.png | width=400]] |
  --- |
- Figure 6. Nitrogen application reduction needed to reduce groundwater nitrate loading to less than 35
-kg N/ha/crop, compared with average nitrogen applied (synthetic fertilizer and manure) and nitrogen
-harvested. |
+ Figure 6. Nitrogen application reduction needed to reduce groundwater nitrate loading to less than 35 kg N/ha/crop, compared with average nitrogen applied (synthetic fertilizer and manure) and nitrogen harvested. |
 
  [[ figure7.png | width=400]] |
  --- |
